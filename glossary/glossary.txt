@@ -51,6 +51,7 @@ agāraṁ	casa
 ājāneyyaṁ	reconocer
 ajeyyo	imbatible
 ājīvaṁ	medio de vida
+ajjhāvasati	vive
 ajjhogāhetvā	habiendo penetrado
 ajjhosa	aferrado
 ajjhosāya	aferrado
@@ -136,8 +137,8 @@ ariyo aṭṭhaṅgiko maggo	Camino Óctuple Noble
 ārogye	salud
 āropetvā	habiendo alzado
 āropito	alzado
-asaddhammā	malas bases
-asaddhamme	malas bases
+asaddhammā	malas razones
+asaddhamme	malas razones
 asammosāya	preservación
 asaṁvarañca	desenfreno
 asaṁvaro	desenfreno
@@ -221,6 +222,7 @@ bhogā	riqueza
 bhojane	el comer
 bhoto	señor
 bhūmi	terreno
+bodhi	despertar
 brahmacārayo	de conducta santa
 brahmacariyaṁ	conducta santa
 brāhmaṇā	brahmanes
@@ -269,13 +271,13 @@ dāyādehi	herederos
 dāyādo	heredero
 desenti	enseñan
 desessāmi	enseñaré
-dhammā	bases
-dhammaṁ	bases
-dhammānaṁ	bases
-dhamme	bases
-dhammehi	bases
+dhammā	razones
+dhammaṁ	razones
+dhammānaṁ	razones
+dhamme	razones
+dhammehi	razones
 dhammikā	genuinas
-dhammo	bases
+dhammo	razón
 dhanā	tesoros
 dhanāni	tesoros
 dhanāyanti	atesorar
@@ -369,6 +371,7 @@ jāti	procedencia
 jigucchanti	le huyen
 jiṇṇo	deteriorado
 jīvikā	modo de vida
+jīvita	vida
 kacci nu	¿Verdad que...
 kakkasā	crudas
 kālakiriyā	cumplimiento de tiempo
@@ -433,6 +436,7 @@ loko	mundo
 luddo	depredador
 lujjati	se deshace
 maccharī	mezquinos
+macchera	mezquindad
 maccu	muerte
 mada	embriaguez
 madena	embriaguez
@@ -699,8 +703,8 @@ sacchikatvā	atestiguar
 saddā	sonido
 saddahati	confía
 saddhā	tener confianza
-saddhammā	las buenas bases
-saddhamme	las buenas bases
+saddhammā	las buenas razones
+saddhamme	las buenas razones
 saddhiṁ	junto
 saddho	confianza
 sādhu	bien
@@ -730,8 +734,8 @@ samayaṁ	ocasión
 sambhavā	sucedida
 sambhavanti	suceden
 sambhoti	sucede
-sambodhāya	esclarecimiento
-sambodhi	esclarecimiento
+sambodhāya	despertar
+sambodhi	despertar
 sāmī	amo y señor
 sammā	cabal
 sammodanīyaṁ	deleitable
@@ -825,6 +829,7 @@ sumano	radiante
 sumedhaso	inteligente
 suṇātha	escuchen
 suññato	vacío
+suppaṭividdha	bien penetrado
 susamāraddhā	emprendido
 suta	escuchar
 sutavā	instruido
