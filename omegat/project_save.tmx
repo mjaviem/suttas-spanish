@@ -493,11 +493,11 @@ atthi, bhikkhave, kammaṁ sukkaṁ sukkavipākaṁ;
 atthi, bhikkhave, kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ;
 atthi, bhikkhave, kammaṁ akaṇhaasukkaṁ akaṇhaasukkavipākaṁ kammakkhayāya saṁvattati.</seg>
       </tuv>
-      <tuv lang="es-AR">
-        <seg>Hay, bhikkhus, actos oscuros de consecuencia oscura;
-hay, bhikkhus, actos luminosos de consecuencia luminosa;
-hay, bhikkhus, actos oscuros y luminosos de consecuencia oscura y luminosa;
-hay, bhikkhus, actos ni oscuros ni luminosos de consecuencia ni oscura ni luminosa, que producen el desgaste de los actos.</seg>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261222T131148Z">
+        <seg>Bhikkhus, hay actos oscuros de consecuencia oscura;
+bhikkhus, hay actos luminosos de consecuencia luminosa;
+bhikkhus, hay actos oscuros y luminosos de consecuencia oscura y luminosa;
+bhikkhus, hay actos ni oscuros ni luminosos de consecuencia ni oscura ni luminosa, que producen el desgaste de los actos.</seg>
       </tuv>
     </tu>
     <tu>
@@ -2344,8 +2344,8 @@ y se queda aferrado a eso.</seg>
       <tuv lang="pi">
         <seg>Imāni kho, bhikkhave, cattāri kammāni mayā sayaṁ abhiññā sacchikatvā paveditānī”ti.</seg>
       </tuv>
-      <tuv lang="es-AR">
-        <seg>Pues estos cuatro actos, bhikkhus, fueron dados a conocer por mí, habiendo tomado conciencia y atestiguado por mí mismo.»</seg>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261222T131341Z">
+        <seg>Pues, bhikkhus, estos cuatro actos fueron dados a conocer por mí, habiendo tomado conciencia y atestiguado por mí mismo.»</seg>
       </tuv>
     </tu>
     <tu>
@@ -6674,8 +6674,8 @@ upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ 
       <tuv lang="pi">
         <seg>“Cattārimāni, bhikkhave, kammāni mayā sayaṁ abhiññā sacchikatvā paveditāni.</seg>
       </tuv>
-      <tuv lang="es-AR">
-        <seg>«Estos cuatro actos, bhikkhus, fueron dados a conocer por mí, habiendo tomado conciencia y atestiguado por mí mismo.</seg>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261222T130908Z">
+        <seg>«Bhikkhus, estos cuatro actos fueron dados a conocer por mí, habiendo tomado conciencia y atestiguado por mí mismo.</seg>
       </tuv>
     </tu>
     <tu>
