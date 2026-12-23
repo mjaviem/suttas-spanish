@@ -4,6 +4,8 @@
 abbhatthaṁ	de vuelta a casa
 abbhuggacchati	trasciende
 abhabbo	incapaz
+ābhānaṁ	resplandor
+ābhassarānaṁ	resplandecientes
 abhijjhā	codicia
 abhijjhālu	codicioso
 abhikkantaṁ	magnífico
@@ -117,6 +119,8 @@ aparisesā	sin resto
 apariyantavatiṁ	sin límites
 apāyaṁ	penuria
 appamāda	atención
+appamāṇābhānaṁ	de resplandor ilimitado
+appamāṇasubhānaṁ	de belleza ilimitada
 appamattako	insignificante
 appamatto	sobrio
 appekacce	algunos
@@ -225,6 +229,7 @@ bhūmi	terreno
 bodhi	despertar
 brahmacārayo	de conducta santa
 brahmacariyaṁ	conducta santa
+brahmakāyikānaṁ	del séquito de Brahmā
 brāhmaṇā	brahmanes
 buddhe	despierto
 byādhi	enfermedad
@@ -242,6 +247,7 @@ carituṁ	conducir
 caritvā	habiéndose conducido
 cariya	conducta
 cariyā	conducta
+cātumahārājikānaṁ	de los Cuatro Grandes Reyes
 cavanatā	tránsito
 cāvetukāmo	deseando derribar
 cetanā	disposición
@@ -410,6 +416,7 @@ keḷāyanti	guardan
 khalu	en efecto
 khamo	tolerante
 khandhānaṁ	montones
+khattiya	khattiya
 khayo	desgaste
 khema	seguridad
 khetta	campo
@@ -443,8 +450,10 @@ madena	embriaguez
 maggo	camino
 mahallako	mayor
 mahapphalo	muy fructífera
+mahāsālā	grande noble
 mahato	a mayor
 majjhena	medio
+mālāguḷa	guirnalda de flores
 mamāyanti	adueñar
 manāpā	gratas
 manāpāya	grato
@@ -470,7 +479,7 @@ micchā	equivocada
 mohā	ofuscamiento
 mohe	ofuscamiento
 moho	ofuscamiento
-musāvādā	prédicas falsas
+musāvādā	predicar falsedades
 mute	sentido
 muṭṭhā	extraviado
 nādhiṭṭhāti	no supone
@@ -493,6 +502,7 @@ nidāna	origen
 nijjhānaṁ	profundización
 nikaṭṭha	retirado
 nimittaṁ	rasgo
+nimmānaratīnaṁ	que se deleitan en la creación
 nimujjati	se sumerge
 nirāmisāpi	no mundana
 nirayaṁ	desgracia
@@ -585,6 +595,7 @@ pāpako	malo
 parabyābādhāyapi	abrumar a otro
 paraṁ	después
 parama	sumo
+paranimmitavasavattīnaṁ	que controlan las creaciones de otros
 parāyaṇo	inclinado
 paribbājakā	peregrinos
 paribbājakānaṁ	peregrinos
@@ -611,6 +622,8 @@ paripuṇṇaṁ	acabada
 pāripūriyā	colmar
 parisodheti	purificar (algo de)
 parisuddhaṁ	pura
+parittābhānaṁ	de resplandor limitado
+parittasubhānaṁ	de belleza limitada
 parivitakko	vacilación
 pariyādiṇṇaṁ	agotada
 pariyesanā	pesquisas
@@ -670,6 +683,7 @@ pīti	júbilo
 piyaṁ	apreciable
 piyo	apreciable
 porī	educadas
+pūga	gremio
 puggalā	individuos
 puggalo	individuo
 puñja	pila
@@ -680,6 +694,7 @@ puthujjano	hombre común
 rāga	afición
 rāgā	afición
 rāgo	afición
+rājakula	familia real
 rajanīyā	tentadoras
 rakkhita	protegidas
 rasā	sabor
@@ -811,8 +826,11 @@ somanassaṁ	gozo
 sotāpanno	adentrado en la corriente
 sovaggikaṁ	propicia
 sovaggiko	propicio
+subhakiṇhānaṁ	de belleza total
 sucarita	buena conducta
 sucarite	buena conducta
+sudassānaṁ	de bella apariencia
+sudassīnaṁ	de visión excelente
 suddha	pura
 sugatiṁ	buena fortuna
 sugato	afortunado
@@ -850,6 +868,7 @@ tato	de ahí que
 tatra	en este asunto
 tatridaṁ	esto aquí
 tattha	en ese aspecto
+tāvatiṁsānaṁ	de los Treinta y Tres
 tenañjaliṁ	presentaron respetos con las palmas unidas
 tenupasaṅkami	se acercó
 ṭhāna	situación
@@ -862,6 +881,7 @@ tenupasaṅkami	se acercó
 tibba	punzante
 tiṭṭhati	se queda
 tuṇhībhūtā	en silencio
+tusitānaṁ	Tusita
 tveva	pero
 ubhayabyābādhāyapi	abrumar a los dos
 ubho	ambos
@@ -888,7 +908,7 @@ uparati	terminar
 upāsakaṁ	seguidor laico
 upāsake	seguidores laicos
 upasamāya	paz
-upasampajja	alcanzando
+upasampajja	tras alcanzar
 upāsikā	seguidora laica
 upaṭṭhahanti	asisten
 upavadati	reprocha
@@ -922,6 +942,7 @@ vedanaṁ	sensaciones
 vedanāṁ	sensaciones
 vedanānaṁ	sensaciones
 vedeti	siente
+vehapphalānaṁ	de gran fruto
 vepullāya	plenitud
 vera	hostilidad
 veramaṇī	abstención
@@ -995,6 +1016,7 @@ yadidaṁ	es decir
 yajamānānaṁ	ofrendantes
 yaṁ	lo que
 yāmaṁ	vigilia
+yāmānaṁ	Yāma
 yāpanāya	manutención
 yasmā	puesto que
 yathā	porque
