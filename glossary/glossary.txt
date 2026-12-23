@@ -1021,3 +1021,7 @@ adinnādānā	tomar lo que no se ha dado
 dinnaṁ	lo que se ha dado
 anapadesaṁ	sin referencias
 hetu	causa
+adhammacariyāvisamacariyā	conducta que no es de las razones, conducta desbalanceada
+dhammacārī samacārī	alguien que se conduce por las razones y se conduce balanceadamente
+dhammacariyāsamacariyā	conducta que es de las razones, conducta balanceada
+paro loko	otro mundo
