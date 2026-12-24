@@ -803,8 +803,16 @@ y los hombres comunes le huyen</seg>
       <tuv lang="pi">
         <seg>Cakkhuñceva rūpā ca, sotañca saddā ca, ghānañca gandhā ca, jivhā ca rasā ca, kāyo ca phoṭṭhabbā ca, mano ca dhammā ca— idaṁ vuccati, bhikkhave, sabbaṁ.</seg>
       </tuv>
-      <tuv lang="es-AR" changeid="mjaviem" changedate="20261104T201059Z">
-        <seg>El ojo y las imágenes, el oído y los sonidos, la nariz y los olores, la lengua y los sabores, el cuerpo y los tangibles, la mente y las razones: esto se llama, bhikkhus, el todo.</seg>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261224T175128Z">
+        <seg>El ojo y las imágenes, el oído y los sonidos, la nariz y los olores, la lengua y los sabores, el cuerpo y los tangibles, la mente y las razones: Bhikkhus, esto se llama el todo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
+        <seg>Cakkhuñceva rūpā ca, sotañceva saddā ca, ghānañceva gandhā ca, jivhā ceva rasā ca, kāyo ceva phoṭṭhabbā ca, mano ceva dhammā ca— idaṁ vuccati, bhikkhave, dvayaṁ.</seg>
+      </tuv>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261224T175225Z">
+        <seg>El ojo y las imágenes, el oído y los sonidos, la nariz y los olores, la lengua y los sabores, el cuerpo y los tangibles, la mente y las razones: Bhikkhus, estos se llaman los pares.</seg>
       </tuv>
     </tu>
     <tu>
@@ -3318,6 +3326,14 @@ y se queda aferrado a eso.</seg>
     </tu>
     <tu>
       <tuv lang="pi">
+        <seg>Kiñca, bhikkhave, dvayaṁ?</seg>
+      </tuv>
+      <tuv lang="es-AR">
+        <seg>¿Y qué son, bhikkhus, los pares?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
         <seg>Kiñca, bhikkhave, pabhaṅgu, kiṁ appabhaṅgu?</seg>
       </tuv>
       <tuv lang="es-AR" changeid="mjaviem" changedate="20260723T212723Z" creationid="mjaviem" creationdate="20260723T212723Z">
@@ -3868,6 +3884,14 @@ y se queda aferrado a eso.</seg>
       </tuv>
       <tuv lang="es-AR" changeid="mjaviem" changedate="20260501T210050Z" creationid="mjaviem" creationdate="20260501T210050Z">
         <seg>Y un hombre a la zaga con la espada alzada te seguirá a la zaga. </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
+        <seg>Puṭṭho ca na sampāyeyya.</seg>
+      </tuv>
+      <tuv lang="es-AR">
+        <seg>Y siendo preguntado, no podría proseguir.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5102,6 +5126,14 @@ disipa completamente sin las secreciones.</seg>
     </tu>
     <tu>
       <tuv lang="pi">
+        <seg>Uttariñca vighātaṁ āpajjeyya.</seg>
+      </tuv>
+      <tuv lang="es-AR">
+        <seg>Y más allá, participaría de un caos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
         <seg>Vedanaṁ vikiratha vidhamatha viddhaṁsetha vikīḷaniyaṁ karotha taṇhākkhayāya paṭipajjatha.</seg>
       </tuv>
       <tuv lang="es-AR" changeid="mjaviem" changedate="20260911T023054Z" creationid="mjaviem" creationdate="20251225T191051Z">
@@ -5778,10 +5810,18 @@ ayaṁ vuccati, bhikkhave, brahmacariyattho”ti.</seg>
     </tu>
     <tu>
       <tuv lang="pi">
+        <seg>Yo, bhikkhave, evaṁ vadeyya: ‘ahametaṁ dvayaṁ paccakkhāya aññaṁ dvayaṁ paññapessāmī’ti, tassa vācāvatthukamevassa.</seg>
+      </tuv>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261224T175018Z">
+        <seg>Bhikkhus, quienquiera dijese así: "Habiendo rechazado estos pares, describiré otros pares", para él serían ciertamente palabras infundadas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
         <seg>Yo, bhikkhave, evaṁ vadeyya: ‘ahametaṁ sabbaṁ paccakkhāya aññaṁ sabbaṁ paññāpessāmī’ti, tassa vācāvatthukamevassa; puṭṭho ca na sampāyeyya, uttariñca vighātaṁ āpajjeyya.</seg>
       </tuv>
-      <tuv lang="es-AR" changeid="mjaviem" changedate="20261102T134649Z">
-        <seg>Quienquiera, bhikkhus, dijese así: "Habiendo rechazado este todo, describiré otro todo", para él serían ciertamente palabras infundadas; y siendo preguntado, no podría proseguir, y más allá, participaría de un caos.</seg>
+      <tuv lang="es-AR" changeid="mjaviem" changedate="20261224T175155Z">
+        <seg>Bhikkhus, quienquiera dijese así: "Habiendo rechazado este todo, describiré otro todo", para él serían ciertamente palabras infundadas; y siendo preguntado, no podría proseguir, y más allá, participaría de un caos.</seg>
       </tuv>
     </tu>
     <tu>
@@ -6741,6 +6781,14 @@ upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ 
       </tuv>
       <tuv lang="es-AR" changeid="mjaviem" changedate="20260711T223542Z" creationid="mjaviem" creationdate="20260206T141212Z">
         <seg>Kaccāna, de hecho este mundo, mayormente, está asentado en dos: el 'hay' y el 'no lo hay'.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="pi">
+        <seg>“Dvayaṁ vo, bhikkhave, desessāmi.</seg>
+      </tuv>
+      <tuv lang="es-AR">
+        <seg>«Bhikkhus, les enseñaré los pares.</seg>
       </tuv>
     </tu>
     <tu>
